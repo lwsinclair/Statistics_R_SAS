@@ -1,0 +1,8 @@
+{
+  "bundle": "t001_mlr_houseprice",
+  "source_file": "MLR_HOUSEPRICE_Q2_Alex.sas",
+  "source_blob_sha": "1c8355f0dd20b0ef5780935f1ce5b4ac7eecea6e",
+  "source_commit": "4c1181513d4d707f6db7b6f7eb28846140b78527",
+  "tier": "real_data",
+  "notes": "Multiple linear regression on Ames house price data. Original script reads U:\\Houseprice\\{train,test}.csv; adapted to use inline DATALINES mock data (20 train rows, 5 test rows). PROC SQL CASE WHEN neighborhood encoding, log transforms, PROC GLMSELECT stepwise BIC selection, PROC REG diagnostics. PROC EXPORT and visualization procs omitted as not needed for core regression logic."
+}

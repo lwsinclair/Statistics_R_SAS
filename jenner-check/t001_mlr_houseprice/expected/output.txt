@@ -1,0 +1,53 @@
+The GLMSELECT Procedure
+
+
+Dependent Variable: LOGSALEPRICE
+
+
+Number of Observations Used: 20
+
+                                              Stepwise Selection Summary                                               
+
+    Step    Action      Effect  Number Effects In  R-Square  Adj R-Sq       AIC      AICC       BIC       SBC      C(p)
+--------  --------  ----------  -----------------  --------  --------  --------  --------  --------  --------  --------
+       1   Entered  TOTAL_BATH                  1    0.7966    0.7853  -71.0615  -70.3556  -68.6683  -69.0700    2.1214
+       2   Entered  LOGLOTAREA                  2    0.8280    0.8077  -72.4119  -70.9119  -68.7683  -69.4247    1.3263
+
+        Parameter Estimates         
+
+Parameter   Estimate  Standard Error
+----------  --------  --------------
+Intercept    9.58647         1.03798
+LOGLOTAREA   0.20051         0.11388
+TOTAL_BATH   0.31021        0.036377
+
+R-Square            0.8280    Adj R-Sq            0.8077
+
+
+                                                   The REG Procedure                                                    
+                                                     Model: MODEL1                                                      
+                                            Dependent Variable: logSalePrice                                            
+
+Source                 DF  Sum of Squares  Mean Square   F Value    Pr > F
+---------------  --------  --------------  -----------  --------  --------
+Model                   7         2.01274      0.28753     11.80    0.0002
+Error                  12         0.29248      0.02437                    
+Corrected Total        19         2.30521                                 
+
+Root MSE           0.15612    R-Square            0.8731
+Dependent Mean      12.04752    Adj R-Sq            0.7991
+Coeff Var          1.29586
+
+                          Parameter Estimates                           
+
+Variable                DF  Estimate  Standard Error   t Value  Pr > |t|
+----------------  --------  --------  --------------  --------  --------
+Intercept                1  11.72868         5.17463      2.27    0.0427
+loggrlivarea             1  -0.42183         0.26199     -1.61    0.1333
+neighborhood_num         1   0.00157         0.00759      0.21    0.8400
+loglotarea               1   0.10548         0.15325      0.69    0.5044
+total_bath               1   0.33950         0.07085      4.79    0.0004
+bedroomabvgr             1   0.10456         0.06129      1.71    0.1137
+garagecars               1   0.07502         0.10233      0.73    0.4776
+yearremodadd             1   0.00064         0.00280      0.23    0.8241
+
